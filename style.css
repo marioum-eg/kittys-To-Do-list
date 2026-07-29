@@ -1,0 +1,63 @@
+body {
+    background-image: url('kitty.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-style: italic;
+    font-weight: bold;
+}
+h1 {
+    text-align: center;
+    color: violet;
+}
+input {
+    border-radius: 10px;
+    padding: 8px 25px;
+}
+input:hover {
+    background-color: rgb(243, 220, 245);
+}
+.hero {
+    border-radius: 16px;
+    padding: 10px 20px;
+    background-color: rgba(255, 136, 166, 0.733);
+    display: table;
+    margin: 0 auto;
+    text-align: center;
+
+}
+#message {
+    color: red;
+}
+li {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: rgba(255, 136, 166, 0.733);
+    border-radius: 10px;
+    border-color: rgb(192, 31, 71);
+    display: inline-table;
+    margin-left: 20px;
+}
+li span {
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: table;
+}
+li input {
+    margin-top: 10px;
+    margin-left: 10px;
+    display: block;
+}
+button {
+    margin-top: 10px;
+    background-color: violet;
+    border-color: blueviolet;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    margin-left: 10px;
+}
+button:hover {
+    background-color: rgba(211, 104, 211, 0.918);
+}
